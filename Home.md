@@ -4,8 +4,8 @@ Shadow的Wiki正在建设中。我们的建设方法是先在掘金这样的外�
 
 因此，也希望大家多多在掘金点赞，提高Shadow在掘金上的曝光量。
 
-[开源公告](https://mp.weixin.qq.com/s/lBiJEdD81yOBVqsqXpPRww)
-[Android插件框架的两个作用](https://juejin.im/post/5d1303c06fb9a07eba2c4c83)
-[Shadow为什么要求插件和宿主包名一致](https://juejin.im/post/5d13579cf265da1b957067af)
-[Shadow的缺点介绍](https://juejin.im/post/5d13214cf265da1bc41462c1)
-[Shadow解决Activity等组件生命周期的方法解析](https://juejin.im/user/5d12faee6fb9a07ed8425178/posts)
+* [开源公告](https://mp.weixin.qq.com/s/lBiJEdD81yOBVqsqXpPRww)
+* [Android插件框架的两个作用](https://juejin.im/post/5d1303c06fb9a07eba2c4c83)
+* [Shadow为什么要求插件和宿主包名一致](https://juejin.im/post/5d13579cf265da1b957067af)
+* [Shadow的缺点介绍](https://juejin.im/post/5d13214cf265da1bc41462c1)
+* [Shadow解决Activity等组件生命周期的方法解析](https://juejin.im/user/5d12faee6fb9a07ed8425178/posts)
