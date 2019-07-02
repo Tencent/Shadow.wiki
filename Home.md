@@ -10,3 +10,4 @@ Shadow的Wiki正在建设中。我们的建设方法是先在掘金这样的外�
 * [Shadow的缺点介绍](https://juejin.im/post/5d13214cf265da1bc41462c1)
 * [Shadow解决Activity等组件生命周期的方法解析](https://juejin.im/user/5d12faee6fb9a07ed8425178/posts)
 * [Shadow的跨进程设计与插件Service原理](https://juejin.im/post/5d1968545188255543342406)
+* [Shadow的全动态设计原理解析](https://juejin.im/post/5d1b466f6fb9a07ed524b995)
