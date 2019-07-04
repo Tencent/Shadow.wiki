@@ -12,3 +12,4 @@ Shadow的Wiki正在建设中。我们的建设方法是先在掘金这样的外�
 * [Shadow的跨进程设计与插件Service原理](https://juejin.im/post/5d1968545188255543342406)
 * [Shadow的全动态设计原理解析](https://juejin.im/post/5d1b466f6fb9a07ed524b995)
 * [Shadow解决插件和宿主有同名View的方法解析](https://juejin.im/post/5d1c2150e51d4556dc29369a)
+* [Shadow支持WebView使用file:///android_asset/协议加载插件资源的方法](https://juejin.im/entry/5d1d648ce51d4510a5033620)
