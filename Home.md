@@ -14,3 +14,4 @@ Shadow的Wiki正在建设中。我们的建设方法是先在掘金这样的外�
 * [Shadow解决插件和宿主有同名View的方法解析](https://juejin.im/post/5d1c2150e51d4556dc29369a)
 * [Shadow支持WebView使用file:///android_asset/协议加载插件资源的方法](https://juejin.im/entry/5d1d648ce51d4510a5033620)
 * [调试研究Shadow对字节码编辑的正确姿势](https://juejin.im/post/5d1f03dce51d455d877e0d91)
+* [Shadow对插件包管理的设计](https://juejin.im/post/5d2ec812e51d45778f076de3)
