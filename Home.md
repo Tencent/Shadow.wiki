@@ -15,3 +15,4 @@ Shadow的Wiki正在建设中。我们的建设方法是先在掘金这样的外�
 * [Shadow支持WebView使用file:///android_asset/协议加载插件资源的方法](https://juejin.im/entry/5d1d648ce51d4510a5033620)
 * [调试研究Shadow对字节码编辑的正确姿势](https://juejin.im/post/5d1f03dce51d455d877e0d91)
 * [Shadow对插件包管理的设计](https://juejin.im/post/5d2ec812e51d45778f076de3)
+* [Shadow对PackageManager的处理方法](https://juejin.im/post/5d37dcf1e51d4510664d17d4)
