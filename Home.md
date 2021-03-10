@@ -8,7 +8,7 @@ Shadow的Wiki正在建设中。我们的建设方法是先在掘金这样的外�
 * [Android插件框架的两个作用](https://juejin.im/post/5d1303c06fb9a07eba2c4c83)
 * [Shadow为什么要求插件和宿主包名一致](https://juejin.im/post/5d13579cf265da1b957067af)
 * [Shadow的缺点介绍](https://juejin.im/post/5d13214cf265da1bc41462c1)
-* [Shadow解决Activity等组件生命周期的方法解析](https://juejin.im/user/5d12faee6fb9a07ed8425178/posts)
+* [Shadow解决Activity等组件生命周期的方法解析](https://juejin.cn/post/6844903876655579150)
 * [Shadow的跨进程设计与插件Service原理](https://juejin.im/post/5d1968545188255543342406)
 * [Shadow的全动态设计原理解析](https://juejin.im/post/5d1b466f6fb9a07ed524b995)
 * [Shadow解决插件和宿主有同名View的方法解析](https://juejin.im/post/5d1c2150e51d4556dc29369a)
